@@ -1,0 +1,10 @@
+{
+  "newUser": {
+    "salutation": "Ms",
+    "firstName": "Hiruni",
+    "lastName": "Silva",
+    "emailPrefix": "hiruni.test.",
+    "country": "Sri Lanka",
+    "role": "User"
+  }
+}

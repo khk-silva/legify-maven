@@ -1,0 +1,17 @@
+{
+  "ticket1": {
+    "priority": "High",
+    "category": "Technical Support",
+    "subject": "System not responding",
+    "description": "When clicking the dashboard, the system freezes.",
+    "attachment": "C:/Users/Hiruni/Downloads/header.docx"
+  },
+
+  "ticket2": {
+    "priority": "Medium",
+    "category": "Access Management",
+    "subject": "Invoice mismatch",
+    "description": "Invoice amount does not match the displayed total.",
+    "attachment": ""
+  }
+}
